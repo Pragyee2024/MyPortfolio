@@ -135,23 +135,6 @@ section h2 {
     margin-bottom: 24px;
 }
 
-.role {
-    font-size: 40px;
-    line-height: 1.1;
-    letter-spacing: -1px;
-    margin-bottom: 24px;
-}
-
-.role b {
-    display: inline-block;
-    font-weight: 400;
-    transition: opacity 0.3s, transform 0.3s;
-}
-
-.role b.out {
-    opacity: 0;
-    transform: translateY(-14px);
-}
 
 .intro {
     color: var(--accent);
@@ -190,3 +173,4 @@ section h2 {
     font-size: 18px;
     margin-bottom: 12px;
 }
+
