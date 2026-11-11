@@ -183,9 +183,7 @@ section h2 {
 
 .about {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-    align-items: center;
+    
 }
 
 .about-text p {
