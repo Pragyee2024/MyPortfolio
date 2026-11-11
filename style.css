@@ -180,3 +180,16 @@ section h2 {
 .hero-links a:hover {
     background-size: 100% 100%;
 }
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.about-text p {
+    color: var(--accent);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
