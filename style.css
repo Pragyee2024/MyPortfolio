@@ -22,6 +22,7 @@ body {
     background: var(--bg);
     color: var(--ink);
     font-family: 'Redaction', serif;
+    overflow-x: hidden;
 }
 
 a {
@@ -128,9 +129,9 @@ section h2 {
 }
 
 .panel h1 {
-    font-size: 88px;
+    font-size: clamp(44px, 8vw, 88px);
     line-height: 0.95;
-    letter-spacing: -3px;
+    letter-spacing: -2px;
     margin-top: 8px;
     margin-bottom: 24px;
 }
@@ -197,7 +198,7 @@ section h2 {
 
 .skill-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
 }
 
@@ -209,7 +210,7 @@ section h2 {
 }
 
 .skill:hover {
-    transform: translate3d(-4px, -6px, 0);
+    transform: translateZ(-4px);
     background: var(--teal);
     color: #fff;
 }
