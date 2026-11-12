@@ -28,3 +28,13 @@ function onScroll() {
 
 window.addEventListener("scroll", onScroll);
 onScroll();
+
+if (burger) {
+    burger.addEventListener("click", () => {
+        links.classList.toggle("open");
+    });
+
+    links.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => links.classList.remove("open"));
+    });
+}
