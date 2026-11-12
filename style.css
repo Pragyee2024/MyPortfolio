@@ -174,11 +174,45 @@ section h2 {
     margin-bottom: 12px;
 }
 
-/*.skill i {
-    font-size: 48px;
-    margin-bottom: 14px;
-}*/
+.skills {
+    background: var(--ink);
+    color: #fff;
+}
 
 .skill-grid {
-    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill {
+    padding: 26px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: transform 0.3s, background 0.3s, color 0.3s;
+}
+
+.skill:hover {
+    transform: translate3d(-6px);
+    background: var(--bg);
+    color: var(--ink);
+}
+
+.skill i {
+    font-size: 48px;
+    margin-bottom: 14px;
+}
+
+.skill:hover i {
+    background: ;
+    color: ;
+}
+
+.skill h3 {
+    font-size: 20px;
+}
+
+.skill p {
+    opacity: 0.75;
+    font-size: 15px;
 }
