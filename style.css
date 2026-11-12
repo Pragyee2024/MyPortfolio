@@ -241,3 +241,34 @@ section h2 {
     opacity: 0.75;
     font-size: 15px;
 }
+
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 100px;
+    }
+
+    .portrait {
+        width: 60%;
+        margin-bottom: 30px;
+    }
+
+    .panel {
+        padding: 0 8% 60px;
+    }
+
+    section {
+        padding: 80px 6%;
+    }
+
+    .skill-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    .skill-grid {
+        grid-template-columns: 1fr;
+    }
+}
