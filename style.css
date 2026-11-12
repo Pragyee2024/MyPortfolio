@@ -66,11 +66,6 @@ section h2 {
     letter-spacing: -1px;
 }
 
-.logo span {
-    padding: 0 4px;
-    border-radius: 4px;
-    background: var(--teal);
-}
 
 .links {
     display: flex;
