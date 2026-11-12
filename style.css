@@ -193,19 +193,27 @@ section h2 {
 }
 
 .skill:hover {
-    transform: translate3d(-6px);
-    background: var(--bg);
-    color: var(--ink);
+    transform: translate3d(-4px, -6px, 0);
+    background: var(--teal);
+    color: #fff;
 }
 
 .skill i {
-    font-size: 48px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 72px;
+    height: 72px;
     margin-bottom: 14px;
+    font-size: 40px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.08);
+    transition: background 0.3s, transform 0.3s;
 }
 
 .skill:hover i {
-    background: ;
-    color: ;
+    background: var(--accent);
+    transform: scale(1.1);
 }
 
 .skill h3 {
