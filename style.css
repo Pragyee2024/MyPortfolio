@@ -135,6 +135,22 @@ section h2 {
     margin-bottom: 24px;
 }
 
+.role {
+    font-size: 36px;
+    margin-bottom: 24px;
+    color: var(--teal);
+}
+
+.role .w {
+    display: inline-block;
+    color: var(--teal);
+    transition: opacity 0.3s, transform 0.3s;
+}
+
+.role .w.out {
+    opacity: 0;
+    transform: translateY(-14px);
+}
 
 .intro {
     color: var(--accent);
