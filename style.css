@@ -32,6 +32,7 @@ a {
 
 section {
     padding: 100px 8%;
+    scroll-margin-top: 70px;
 }
 
 section h2 {
@@ -243,6 +244,38 @@ section h2 {
 }
 
 
+.burger {
+    display: none;
+    margin-left: auto;
+    font-size: 28px;
+    background: none;
+    border: none;
+    color: var(--ink);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .burger {
+        display: block;
+    }
+
+    .links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 14px;
+        padding: 20px 6%;
+        background: var(--bg);
+    }
+
+    .links.open {
+        display: flex;
+    }
+}
+/*Media Queries*/
 @media (max-width: 900px) {
     .hero {
         grid-template-columns: 1fr;
