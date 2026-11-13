@@ -177,6 +177,7 @@ section h2 {
     background-size: 100% 100%;
 }
 
+/*About Section*/
 .about {
     display: grid;
 }
@@ -187,6 +188,7 @@ section h2 {
     margin-bottom: 12px;
 }
 
+/*Skill section*/
 .skills {
     background: var(--ink);
     color: #fff;
