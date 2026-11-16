@@ -188,6 +188,139 @@ section h2 {
     margin-bottom: 12px;
 }
 
+/*Education*/
+.education {
+    background: var(--bg);
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    padding-left: 100px;
+}
+
+.t-path {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100px;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+}
+
+.t-track,
+.t-glow {
+    fill: none;
+    stroke-linecap: round;
+}
+
+.t-track {
+    stroke: rgba(255, 255, 255, 0.25);
+    stroke-width: 2;
+    stroke-dasharray: 2 9;
+}
+
+.t-glow {
+    stroke: var(--teal);
+    stroke-width: 4;
+    filter: drop-shadow(0 0 6px var(--teal)) drop-shadow(0 0 14px var(--teal));
+}
+
+.t-item {
+    position: relative;
+    margin-bottom: 60px;
+    opacity: 0;
+    transform: translateY(0);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.t-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.t-icon {
+    position: absolute;
+    left: -76px;
+    top: 14px;
+    z-index: 1;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    background: var(--bg);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 20px;
+    transition: background 0.4s, border-color 0.4s, color 0.4s, box-shadow 0.4s, transform 0.3s;
+}
+
+.t-icon.lit {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+}
+
+.t-card {
+    padding: 26px 30px;
+    border-radius: 10px;
+    background: #f2f1ec;
+    color: var(--ink);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.t-year {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--teal);
+}
+
+.t-card h3 {
+    font-size: 24px;
+    margin: 6px 0 10px;
+}
+
+.t-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.t-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.t-line i {
+    width: 16px;
+    text-align: center;
+    color: var(--teal);
+}
+
+.t-item.current .t-icon.lit::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 14px;
+    border: 2px solid var(--teal);
+    animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+    0%   { transform: scale(1);   opacity: 0.8; }
+    100% { transform: scale(1.7); opacity: 0; }
+}
+
+@media (max-width: 560px) {
+    .timeline { padding-left: 70px; }
+    .t-icon { left: -60px; width: 42px; height: 42px; }
+}
+
 /*Skill section*/
 .skills {
     background: var(--ink);
