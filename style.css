@@ -90,7 +90,7 @@ section h2 {
 .hero {
     display: grid;
     grid-template-columns: 45% 1fr;
-    min-height: 100vh;
+    min-height: 90vh;
     padding: 78px 0 0;
 }
 
@@ -180,6 +180,7 @@ section h2 {
 /*About Section*/
 .about {
     display: grid;
+    padding-top: 40px;
     padding-bottom: 50px;
 }
 
@@ -193,6 +194,7 @@ section h2 {
 .education {
     background: var(--bg);
     padding-top: 50px;
+    padding-bottom: 50px;
 }
 
 .timeline {
@@ -420,7 +422,7 @@ section h2 {
     }
 
     .panel {
-        padding: 0 8% 60px;
+        padding: 0 8% 20px;
     }
 
     section {
