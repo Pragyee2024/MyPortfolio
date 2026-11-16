@@ -244,6 +244,10 @@ section h2 {
     transform: translateY(0);
 }
 
+.t-item:last-child {
+    margin-bottom: 0;
+}
+
 .t-icon {
     position: absolute;
     left: -76px;
