@@ -91,7 +91,8 @@ section h2 {
     display: grid;
     grid-template-columns: 45% 1fr;
     min-height: 90vh;
-    padding: 78px 0 0;
+    padding: 78px 0 60px;
+    min-height: 85vh;
 }
 
 .portrait {
@@ -179,14 +180,19 @@ section h2 {
 
 /*About Section*/
 .about {
-    display: grid;
-    padding-top: 40px;
-    padding-bottom: 50px;
+    display: block;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    align-items: start;
+    margin: 0 8%;
+    padding: 40px 0 70px;
+    border-top: 2px solid var(--teal);
 }
 
 .about-text p {
     color: var(--accent);
     font-size: 18px;
+    max-width: none;
     margin-bottom: 12px;
 }
 
@@ -420,6 +426,11 @@ section h2 {
         padding-top: 100px;
     }
 
+    .about {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin: 0 6%;
+    }
     .portrait {
         width: 60%;
         margin-bottom: 30px;
