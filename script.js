@@ -38,3 +38,53 @@ if (burger) {
         link.addEventListener("click", () => links.classList.remove("open"));
     });
 }
+
+const tl = document.getElementById("timeline");
+
+if (tl) {
+    const glow = document.getElementById("glow");
+    const track = document.getElementById("track");
+    const icons = [...tl.querySelectorAll(".t-icon")];
+    const steps = [...tl.querySelectorAll(".t-item")];
+    let len = 0;
+    let ys = [];
+
+    function build() {
+        const pts = icons.map((ic, i) => ({
+            x: steps[i].offsetLeft + ic.offsetLeft + ic.offsetWidth / 2,
+            y: steps[i].offsetTop + ic.offsetTop + ic.offsetHeight / 2
+        }));
+        ys = pts.map(p => p.y);
+
+        let d = `M ${pts[0].x} ${pts[0].y}`;
+        let prev = pts[0];
+        let dir = 1;
+
+        pts.slice(1).forEach(p => {
+            const h = p.y - prev.y;
+            d += ` C ${p.x + 40 * dir} ${prev.y + h / 3}, ${p.x - 40 * dir} ${prev.y + (2 * h) / 3}, ${p.x} ${p.y}`;
+            prev = p;
+            dir *= -1;
+        });
+
+        track.setAttribute("d", d);
+        glow.setAttribute("d", d);
+        len = glow.getTotalLength();
+        glow.style.strokeDasharray = len;
+        update();
+    }
+
+    function update() {
+        const reached = window.innerHeight * 0.65 - tl.getBoundingClientRect().top;
+        const total = ys[ys.length - 1] - ys[0];
+        const p = Math.min(1, Math.max(0, (reached - ys[0]) / total));
+
+        glow.style.strokeDashoffset = len * (1 - p);
+        icons.forEach((ic, i) => ic.classList.toggle("lit", reached >= ys[i]));
+        steps.forEach(s => s.classList.toggle("show", s.getBoundingClientRect().top < window.innerHeight * 0.85));
+    }
+
+    window.addEventListener("load", build);
+    window.addEventListener("resize", build);
+    window.addEventListener("scroll", update);
+}
