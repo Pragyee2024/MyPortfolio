@@ -388,6 +388,22 @@ section h2 {
 }
 
 
+/*Project Section */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.project {
+    overflow: hidden;
+    border: 2px solid var(--ink);
+    border-radius: 8px;
+    background: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
 .burger {
     display: none;
     margin-left: auto;
