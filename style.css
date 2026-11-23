@@ -479,6 +479,13 @@ section h2 {
   box-shadow: 5px 5px 0 var(--lime);
 }
 
+.note {
+    margin-top: 16px;
+    font-weight: 700;
+}
+
+
+
 .burger {
     display: none;
     margin-left: auto;
