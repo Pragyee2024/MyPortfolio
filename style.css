@@ -484,7 +484,14 @@ section h2 {
     font-weight: 700;
 }
 
-
+.footer {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 34px 8%;
+  background: var(--ink);
+  color: #fff;
+}
 
 .burger {
     display: none;
