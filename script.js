@@ -88,3 +88,10 @@ if (tl) {
     window.addEventListener("resize", build);
     window.addEventListener("scroll", update);
 }
+
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const name = form.querySelector("input").value.trim();
+  note.textContent = "Thanks, " + (name || "friend") + "!";
+  form.reset();
+});
