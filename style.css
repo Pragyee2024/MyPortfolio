@@ -459,6 +459,17 @@ section h2 {
   margin: 0 auto;
 }
 
+.contact-form input, .contact-form textarea {
+  padding: 15px 18px;
+  border-radius: 8px;
+  border: 2px solid var(--ink);
+  background: #fff;
+  color: var(--ink);
+  font: 16px "Inter Tight", sans-serif;
+  outline: none;
+  transition: box-shadow 0.3s;
+}
+
 .burger {
     display: none;
     margin-left: auto;
