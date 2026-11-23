@@ -470,6 +470,15 @@ section h2 {
   transition: box-shadow 0.3s;
 }
 
+.contact-form textarea {
+  height: 130px;
+  resize: none;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+  box-shadow: 5px 5px 0 var(--lime);
+}
+
 .burger {
     display: none;
     margin-left: auto;
