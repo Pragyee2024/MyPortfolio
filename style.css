@@ -493,6 +493,22 @@ section h2 {
   color: #fff;
 }
 
+.footer p {
+  flex: 1;
+  opacity: 0.6;
+  font-size: 14px;
+}
+
+.social {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.social a:hover {
+  color: var(--lime);
+}
+
 .burger {
     display: none;
     margin-left: auto;
