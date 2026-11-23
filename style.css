@@ -447,6 +447,18 @@ section h2 {
     font-weight: 700;
 }
 
+/*Contact Section*/
+.contact {
+  text-align: center;
+}
+
+.contact-form {
+  display: grid;
+  gap: 14px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
 .burger {
     display: none;
     margin-left: auto;
