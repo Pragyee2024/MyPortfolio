@@ -95,3 +95,33 @@ form.addEventListener("submit", e => {
   note.textContent = "Thanks, " + (name || "friend") + "!";
   form.reset();
 });
+
+function countUp(el) {
+  const end = parseInt(el.textContent);
+  const plus = el.textContent.includes("+") ? "+" : "";
+  let n = 0;
+  const timer = setInterval(tick, 1200 / end);
+  function tick() {
+    n++;
+    el.textContent = n + plus;
+    if (n >= end) clearInterval(timer);
+  }
+}
+
+const sections = document.querySelectorAll("section:not(.hero)");
+sections.forEach(el => el.classList.add("reveal"));
+
+function reveal(entries) {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add("show");
+    const nums = entry.target.querySelectorAll(".stats b");
+    nums.forEach(countUp);
+    watcher.unobserve(entry.target);
+  });
+}
+
+const watcher = new IntersectionObserver(reveal, {
+  threshold: 0.15
+});
+sections.forEach(el => watcher.observe(el));
