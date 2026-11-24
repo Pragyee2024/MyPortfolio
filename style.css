@@ -459,29 +459,53 @@ section h2 {
   margin: 0 auto;
 }
 
-.contact-form input, .contact-form textarea {
-  padding: 15px 18px;
-  border-radius: 8px;
-  border: 2px solid var(--ink);
-  background: #fff;
-  color: var(--ink);
-  font: 16px "Inter Tight", sans-serif;
-  outline: none;
-  transition: box-shadow 0.3s;
+.contact-form input,
+.contact-form textarea {
+    padding: 15px 18px;
+    border-radius: 8px;
+    border: 2px solid var(--ink);
+    background: #fff;
+    color: var(--ink);
+    font: 16px 'Redaction', serif;
+    outline: none;
+    transition: box-shadow 0.3s;
 }
 
 .contact-form textarea {
-  height: 130px;
-  resize: none;
+    height: 130px;
+    resize: none;
 }
 
-.contact-form input:focus, .contact-form textarea:focus {
-  box-shadow: 5px 5px 0 var(--lime);
+.contact-form input:focus,
+.contact-form textarea:focus {
+    box-shadow: 5px 5px 0 var(--teal);
+}
+
+.btn {
+    padding: 15px 28px;
+    border: 2px solid var(--ink);
+    border-radius: 8px;
+    background: var(--teal);
+    color: #fff;
+    font: 700 17px 'Redaction', serif;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 5px 5px 0 var(--ink);
+}
+
+.btn:active {
+    transform: translate(0, 0);
+    box-shadow: none;
 }
 
 .note {
     margin-top: 16px;
     font-weight: 700;
+    color: var(--accent);
 }
 
 .footer {
@@ -506,7 +530,7 @@ section h2 {
 }
 
 .social a:hover {
-  color: var(--lime);
+  color: var(--teal);
 }
 
 .burger {
@@ -518,6 +542,19 @@ section h2 {
     color: var(--ink);
     cursor: pointer;
 }
+
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: none;
+}
+
 
 @media (max-width: 768px) {
     .burger {
