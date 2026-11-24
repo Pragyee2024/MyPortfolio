@@ -437,13 +437,26 @@ section h2 {
 }
 
 .tags {
-    display: inline-block;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+.tag {
     padding: 5px 12px;
-    border-radius: 4px;
-    background: var(--teal);
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #f4f4f2;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.tag.main {
+    background: var(--ink);
+    border-color: var(--ink);
     color: #fff;
-    font-size: 12px;
-    font-weight: 700;
 }
 
 /*Contact Section*/
