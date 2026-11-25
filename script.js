@@ -125,3 +125,35 @@ const watcher = new IntersectionObserver(reveal, {
   threshold: 0.15
 });
 sections.forEach(el => watcher.observe(el));
+
+//Cursor
+const dot = document.querySelector(".cursor");
+
+if (dot && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    document.body.classList.add("cursor-on");
+
+    let x = window.innerWidth / 2;
+    let y = window.innerHeight / 2;
+    let cx = x;
+    let cy = y;
+
+    window.addEventListener("mousemove", e => {
+        x = e.clientX;
+        y = e.clientY;
+        dot.style.opacity = 1;
+    });
+
+    document.addEventListener("mouseleave", () => dot.style.opacity = 0);
+
+    function follow() {
+        cx += (x - cx) * 0.18;
+        cy += (y - cy) * 0.18;
+        dot.style.transform = `translate(${cx}px, ${cy}px)`;
+        requestAnimationFrame(follow);
+    }
+    follow();
+
+    document.addEventListener("mouseover", e => {
+        dot.classList.toggle("big", !!e.target.closest("a, button, .project, .skill"));
+    });
+}
