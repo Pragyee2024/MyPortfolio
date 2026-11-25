@@ -146,8 +146,8 @@ if (dot && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
     document.addEventListener("mouseleave", () => dot.style.opacity = 0);
 
     function follow() {
-        cx += (x - cx) * 0.18;
-        cy += (y - cy) * 0.18;
+        cx += (x - cx) * 0.1;
+        cy += (y - cy) * 0.1;
         dot.style.transform = `translate(${cx}px, ${cy}px)`;
         requestAnimationFrame(follow);
     }
