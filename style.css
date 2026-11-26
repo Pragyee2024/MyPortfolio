@@ -408,11 +408,6 @@ section h2 {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.project:hover {
-    transform: translate(-6px, -6px);
-    box-shadow: 6px 6px 0 var(--teal);
-}
-
 .project img {
     display: block;
     width: 100%;
