@@ -549,19 +549,6 @@ section h2 {
     cursor: pointer;
 }
 
-
-.reveal {
-    opacity: 0;
-    transform: translateY(40px);
-    transition: opacity 0.8s, transform 0.8s;
-}
-
-.reveal.show {
-    opacity: 1;
-    transform: none;
-}
-
-
 @media (max-width: 768px) {
     .burger {
         display: block;
