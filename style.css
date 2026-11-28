@@ -329,11 +329,6 @@ section h2 {
     100% { transform: scale(1.7); opacity: 0; }
 }
 
-@media (max-width: 560px) {
-    .timeline { padding-left: 70px; }
-    .t-icon { left: -60px; width: 42px; height: 42px; }
-}
-
 /*Skill section*/
 .skills {
     background: var(--ink);
