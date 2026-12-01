@@ -125,10 +125,10 @@
                 </article>
 
                  <article class="project" tabindex="0"
-                    data-meta="Group project · DBMS mini project · 2nd year, 2nd semester"
+                    data-meta="Group project, DBMS mini project, 2nd year, 2nd semester"
                     data-github=""
                     data-live="https://hemolink-loct.onrender.com/">
-                    <img src="BBMS.png" alt="HemoLink">
+                    <img src="images/BBMS.png" alt="HemoLink">
                     <div class="info">
                         <h3>HemoLink</h3>
                         <p>Blood bank management system covering donor registration, stock tracking, expiry alerts and hospital request approval with automatic unit matching.</p>
@@ -198,6 +198,23 @@
         </footer>
 
         <div class="cursor"></div>
+
+        <div class="modal" id="modal">
+            <div class="modal-box">
+                <button class="modal-close" aria-label="Close">&times;</button>
+                <img id="m-img" src="" alt="">
+                <div class="modal-body">
+                    <h3 id="m-title"></h3>
+                    <p id="m-meta" class="m-meta"></p>
+                    <p id="m-text"></p>
+                    <div class="tags" id="m-tags"></div>
+                    <div class="modal-links">
+                        <a id="m-github" class="btn" href="#" target="_blank" rel="noopener">View on GitHub</a>
+                        <a id="m-live" class="btn btn-alt" href="#" target="_blank" rel="noopener">Live demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
         <script src="script.js"></script>
     </body>
 </html>
