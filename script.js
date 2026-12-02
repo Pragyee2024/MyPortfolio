@@ -139,3 +139,58 @@ if (dot && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
         dot.classList.toggle("big", !!e.target.closest("a, button, .project, .skill"));
     });
 }
+
+const modal = document.getElementById("modal");
+
+if (modal) {
+    const mImg = document.getElementById("m-img");
+    const mTitle = document.getElementById("m-title");
+    const mMeta = document.getElementById("m-meta");
+    const mText = document.getElementById("m-text");
+    const mTags = document.getElementById("m-tags");
+    const mGithub = document.getElementById("m-github");
+    const mLive = document.getElementById("m-live");
+
+    function openModal(card) {
+        const img = card.querySelector("img");
+        mImg.src = img.src;
+        mImg.alt = img.alt;
+        mTitle.textContent = card.querySelector("h3").textContent;
+        mText.textContent = card.querySelector(".more").textContent;
+        mTags.innerHTML = card.querySelector(".tags").innerHTML;
+
+        const meta = card.dataset.meta;
+        mMeta.textContent = meta || "";
+        mMeta.hidden = !meta;
+
+        const gh = card.dataset.github;
+        const live = card.dataset.live;
+        mGithub.href = gh || "#";
+        mGithub.hidden = !gh;
+        mLive.href = live || "#";
+        mLive.hidden = !live;
+
+        modal.classList.add("open");
+        document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+        modal.classList.remove("open");
+        document.body.style.overflow = "";
+    }
+
+    document.querySelectorAll(".project").forEach(card => {
+        card.addEventListener("click", () => openModal(card));
+        card.addEventListener("keydown", e => {
+            if (e.key === "Enter") openModal(card);
+        });
+    });
+
+    modal.addEventListener("click", e => {
+        if (e.target === modal || e.target.closest(".modal-close")) closeModal();
+    });
+
+    document.addEventListener("keydown", e => {
+        if (e.key === "Escape") closeModal();
+    });
+}
