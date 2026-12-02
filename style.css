@@ -727,3 +727,19 @@ section h2 {
 .modal-body .tags {
     margin-top: 16px;
 }
+
+.modal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.modal-links .btn {
+    display: inline-block;
+}
+
+.btn-alt {
+    background: #fff;
+    color: var(--ink);
+}
