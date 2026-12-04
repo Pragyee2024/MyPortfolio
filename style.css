@@ -447,39 +447,6 @@ section h2 {
     color: #fff;
 }
 
-/*Contact Section*/
-.contact {
-  text-align: center;
-}
-
-.contact-form {
-  display: grid;
-  gap: 14px;
-  max-width: 520px;
-  margin: 0 auto;
-}
-
-.contact-form input,
-.contact-form textarea {
-    padding: 15px 18px;
-    border-radius: 8px;
-    border: 2px solid var(--ink);
-    background: #fff;
-    color: var(--ink);
-    font: 16px 'Redaction', serif;
-    outline: none;
-    transition: box-shadow 0.3s;
-}
-
-.contact-form textarea {
-    height: 130px;
-    resize: none;
-}
-
-.contact-form input:focus,
-.contact-form textarea:focus {
-    box-shadow: 5px 5px 0 var(--teal);
-}
 
 .btn {
     padding: 15px 28px;
