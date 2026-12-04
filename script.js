@@ -2,8 +2,6 @@ const header = document.querySelector(".header");
 const burger = document.querySelector(".burger");
 const links = document.querySelector(".links");
 const word = document.querySelector(".w");
-const form = document.querySelector(".contact-form");
-const note = document.querySelector(".note");
 
 
 const WORDS = ["Web Developer", "Computer Engineer", "Curious Builder"];
@@ -89,12 +87,7 @@ if (tl) {
     window.addEventListener("scroll", update);
 }
 
-form.addEventListener("submit", e => {
-  e.preventDefault();
-  const name = form.querySelector("input").value.trim();
-  note.textContent = "Thanks, " + (name || "friend") + "!";
-  form.reset();
-});
+
 
 function countUp(el) {
   const end = parseInt(el.textContent);
