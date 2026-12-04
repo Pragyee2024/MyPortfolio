@@ -20,7 +20,7 @@ html {
 
 body {
     background: var(--bg);
-    color: var(--ink);
+    color: var(--accent);
     font-family: 'Redaction', serif;
     overflow-x: hidden;
 }
