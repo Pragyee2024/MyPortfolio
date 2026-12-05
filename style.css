@@ -215,7 +215,7 @@ section h2 {
 
 /*Education*/
 .education {
-    background: var(--bg);
+    border-top: 1px solid var(--line);
     padding-top: 50px;
     padding-bottom: 50px;
 }
@@ -243,15 +243,16 @@ section h2 {
 }
 
 .t-track {
-    stroke: rgba(255, 255, 255, 0.25);
+    stroke: var(--muted);
     stroke-width: 2;
     stroke-dasharray: 2 9;
+    stroke-opacity: 0.35;
 }
 
 .t-glow {
-    stroke: var(--teal);
+    stroke: var(--primary);
     stroke-width: 4;
-    filter: drop-shadow(0 0 6px var(--teal)) drop-shadow(0 0 14px var(--teal));
+    filter: drop-shadow(0 0 6px var(--primary)) drop-shadow(0 0 14px var(--primary));
 }
 
 .t-item {
@@ -283,31 +284,32 @@ section h2 {
     align-items: center;
     border-radius: 14px;
     background: var(--bg);
-    border: 2px solid rgba(255, 255, 255, 0.3);
-    color: rgba(255, 255, 255, 0.5);
+    border: 2px solid var(--line);
+    color: var(--muted);
     font-size: 20px;
     transition: background 0.4s, border-color 0.4s, color 0.4s, box-shadow 0.4s, transform 0.3s;
 }
 
 .t-icon.lit {
-    background: var(--teal);
-    border-color: var(--teal);
-    color: #fff;
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--on-primary);
 }
 
 .t-card {
     padding: 26px 30px;
     border-radius: 10px;
-    background: #f2f1ec;
-    color: var(--ink);
+    background: var(--card);
+    color: var(--text);
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid var(--line);
 }
 
 .t-year {
     font-size: 16px;
     font-weight: 700;
-    color: var(--teal);
+    color: var(--accent);
 }
 
 .t-card h3 {
@@ -330,7 +332,7 @@ section h2 {
 .t-line i {
     width: 16px;
     text-align: center;
-    color: var(--teal);
+    color: var(--accent);
 }
 
 .t-item.current .t-icon.lit::after {
@@ -338,7 +340,7 @@ section h2 {
     position: absolute;
     inset: -2px;
     border-radius: 14px;
-    border: 2px solid var(--teal);
+    border: 2px solid var(--primary);
     animation: pulse 1.8s infinite;
 }
 
@@ -349,8 +351,8 @@ section h2 {
 
 /*Skill section*/
 .skills {
-    background: var(--ink);
-    color: #fff;
+    border-top: 1px solid var(--line);
+    color: var(--text);
 }
 
 .skill-grid {
@@ -361,15 +363,16 @@ section h2 {
 
 .skill {
     padding: 26px;
+    background: var(--card);
     border-radius: 8px;
-    border: 1px solid rgba(255, 255, 255, 0.15);
+    border: 1px solid var(--line);
     transition: transform 0.3s, background 0.3s, color 0.3s;
 }
 
 .skill:hover {
     transform: translateZ(-4px);
-    background: var(--teal);
-    color: #fff;
+    background: var(--primary);
+    color: var(--on-primary);
 }
 
 .skill i {
@@ -381,12 +384,11 @@ section h2 {
     margin-bottom: 14px;
     font-size: 40px;
     border-radius: 16px;
-    background: rgba(255, 255, 255, 0.08);
+    background: var(--primary-soft);
     transition: background 0.3s, transform 0.3s;
 }
 
 .skill:hover i {
-    background: var(--accent);
     transform: scale(1.1);
 }
 
@@ -402,8 +404,8 @@ section h2 {
 
 /* Projects section */
 .projects {
-    background: var(--ink);
-    color: #fff;
+    border-top: 1px solid var(--line);
+    color: var(--text);
 }
 
 .project-grid {
@@ -414,10 +416,10 @@ section h2 {
 
 .project {
     overflow: hidden;
-    border: 2px solid var(--teal);
+    border: 1px solid var(--line);
     border-radius: 8px;
-    background: #fff;
-    color: var(--ink);
+    background: var(--card);
+    color: var(--text);
 }
 
 .project img {
@@ -437,7 +439,7 @@ section h2 {
 }
 
 .info p {
-    color: #444;
+    color: var(--muted);
     font-size: 14px;
     margin: 4px 0 10px;
 }
@@ -451,22 +453,23 @@ section h2 {
 
 .tag {
     padding: 4px 10px;
-    border: 1px solid #ddd;
+    border: 1px solid var(--line);
     border-radius: 6px;
-    background: #f4f4f2;
-    color: var(--ink);
+    background: var(--bg);
+    color: var(--text);
     font-size: 12px;
     font-weight: 600;
 }
 
 .tag.main {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: #fff;
+    background: var(--primary);
+    border-color: var(--primary);
+    color: var(--on-primary);
 }
 
 /*Contact Section*/
 .contact {
+    border-top: 1px solid var(--line);
     text-align: center;
 }
 
@@ -489,17 +492,18 @@ section h2 {
     align-items: center;
     gap: 12px;
     padding: 14px 26px;
-    border: 2px solid var(--teal);
+    border: 2px solid var(--primary);
     border-radius: 10px;
-    background: var(--ink);
-    color: #fff;
+    background: var(--card);
+    color: var(--text);
     font-size: 18px;
     font-weight: 700;
     transition: background 0.3s;
 }
 
 .contact-card:hover {
-    background: var(--teal);
+    background: var(--primary);
+    color: var(--on-primary);
 }
 
 .contact-card i {
@@ -508,10 +512,10 @@ section h2 {
 
 .btn {
     padding: 15px 28px;
-    border: 2px solid var(--ink);
+    border: 2px solid var(--primary);
     border-radius: 8px;
-    background: var(--teal);
-    color: #fff;
+    background: var(--primary);
+    color: var(--on-primary);
     font: 700 17px 'Redaction', serif;
     cursor: pointer;
     transition: transform 0.3s, box-shadow 0.3s;
@@ -519,7 +523,7 @@ section h2 {
 
 .btn:hover {
     transform: translate(-4px, -4px);
-    box-shadow: 5px 5px 0 var(--ink);
+    box-shadow: 5px 5px 0 var(--accent);
 }
 
 .btn:active {
@@ -538,8 +542,9 @@ section h2 {
   align-items: center;
   gap: 30px;
   padding: 34px 8%;
-  background: var(--ink);
-  color: #fff;
+  background: var(--card);
+  color: var(--text);
+  border-top: 1px solid var(--line);
 }
 
 .footer p {
@@ -555,7 +560,7 @@ section h2 {
 }
 
 .social a:hover {
-  color: var(--teal);
+  color: var(--primary);
 }
 
 .burger {
@@ -564,7 +569,7 @@ section h2 {
     font-size: 28px;
     background: none;
     border: none;
-    color: var(--ink);
+    color: var(--text);
     cursor: pointer;
 }
 
@@ -695,10 +700,10 @@ section h2 {
     max-width: 760px;
     max-height: 90vh;
     overflow-y: auto;
-    border: 2px solid var(--teal);
+    border: 1px solid var(--line);
     border-radius: 8px;
-    background: #fff;
-    color: var(--ink);
+    background: var(--card);
+    color: var(--text);
 }
 
 .modal-box img {
@@ -716,8 +721,8 @@ section h2 {
     height: 38px;
     border: none;
     border-radius: 50%;
-    background: var(--ink);
-    color: #fff;
+    background: var(--text);
+    color: var(--bg);
     font-size: 24px;
     line-height: 1;
     cursor: pointer;
@@ -736,13 +741,13 @@ section h2 {
     margin-bottom: 12px;
     font-size: 14px;
     font-weight: 700;
-    color: var(--teal);
+    color: var(--accent);
 }
 
 .modal-body p {
     font-size: 17px;
     line-height: 1.6;
-    color: #333;
+    color: var(--muted);
 }
 
 .modal-body .m-meta {
@@ -765,6 +770,6 @@ section h2 {
 }
 
 .btn-alt {
-    background: #fff;
-    color: var(--ink);
+    background: transparent;
+    color: var(--text);
 }
