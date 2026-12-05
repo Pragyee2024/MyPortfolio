@@ -394,11 +394,13 @@ section h2 {
 
 .skill h3 {
     font-size: 20px;
+    color: var(--text);
 }
 
 .skill p {
-    opacity: 0.75;
     font-size: 15px;
+    color: var(--text);
+    opacity: 1;
 }
 
 
