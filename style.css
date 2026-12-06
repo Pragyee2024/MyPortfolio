@@ -198,9 +198,6 @@ section h2 {
 /*About Section*/
 .about {
     display: block;
-    grid-template-columns: 1fr 2fr;
-    gap: 40px;
-    align-items: start;
     margin: 0 8%;
     padding: 40px 0 70px;
     border-top: 1px solid var(--line);
