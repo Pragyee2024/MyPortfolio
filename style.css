@@ -372,7 +372,6 @@ section h2 {
 .skill:hover {
     transform: translateZ(-4px);
     background: var(--primary);
-    color: var(--on-primary);
 }
 
 .skill i {
@@ -394,12 +393,12 @@ section h2 {
 
 .skill h3 {
     font-size: 20px;
-    color: var(--text);
+    color: inherit;
 }
 
 .skill p {
     font-size: 15px;
-    color: var(--text);
+    color: inherit;
     opacity: 1;
 }
 
@@ -753,7 +752,7 @@ section h2 {
 }
 
 .modal-body .m-meta {
-    color: var(--teal);
+    color: var(--accent);
 }
 
 .modal-body .tags {
