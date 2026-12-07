@@ -369,8 +369,7 @@ section h2 {
 }
 
 .skill:hover {
-    transform: translateZ(-4px);
-    background: var(--primary);
+    background: var(--card-hover);
     border-color: var(--primary);
 }
 
