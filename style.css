@@ -11,6 +11,7 @@
     --primary-soft: rgba(59, 91, 143, 0.12);
     --on-primary: #ffffff;
     --accent: #b74b4b;
+    --card-hover: #eef2f9;
 }
 
 [data-theme="dark"] {
@@ -23,6 +24,7 @@
     --primary-soft: rgba(143, 168, 214, 0.2);
     --on-primary: #0f1226;
     --accent: #e07b7b;
+    --card-hover: #252b50;
 }
 
 * {
