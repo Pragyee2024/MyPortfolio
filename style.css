@@ -369,6 +369,7 @@ section h2 {
 .skill:hover {
     transform: translateZ(-4px);
     background: var(--primary);
+    border-color: var(--primary);
 }
 
 .skill i {
