@@ -502,7 +502,7 @@ section h2 {
 }
 
 .contact-card:hover {
-    background: var(--card-hover);
+    background: var(--primary);
     color: var(--on-primary);
 }
 
