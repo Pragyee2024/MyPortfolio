@@ -645,34 +645,6 @@ section h2 {
     }
 }
 
-/*Cursor*/
-.cursor {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 18px;
-    height: 18px;
-    margin: -9px 0 0 -9px;
-    border-radius: 50%;
-    background: #fff;
-    mix-blend-mode: difference;
-    pointer-events: none;
-    z-index: 9999;
-    opacity: 0;
-    transition: width 0.4s, height 0.4s, margin 0.3s, opacity 0.3s;
-}
-
-.cursor.big {
-    width: 30px;
-    height: 30px;
-    margin: -15px 0 0 -15px;
-}
-
-.cursor-on,
-.cursor-on a,
-.cursor-on button {
-    cursor: none;
-}
 
 /*Project popup*/
 [hidden] {
